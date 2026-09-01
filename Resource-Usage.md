@@ -1,4 +1,5 @@
 Sample graphics for WM RT runtime and memory usage over time. 
+This example uses data from NOAA-EPIC WM PR #33.
 
 ## RUNTIME PLOTS
 
