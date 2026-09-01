@@ -1,3 +1,5 @@
+Sample graphics for WM RT runtime and memory usage over time. 
+
 ## RUNTIME PLOTS
 
 - [control_CubedSphereGrid_intel](https://raw.githubusercontent.com/wiki/NOAA-EPIC/ufs-weather-model/plots/control_CubedSphereGrid_intel_runtime.png)
